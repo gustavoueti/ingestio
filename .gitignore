@@ -41,5 +41,6 @@ htmlcov/
 *.swo
 *~
 
-# Claude Code
-.claude/
+# Claude Code: agents, hooks, kb and settings.json are versioned
+.claude/progress/
+.claude/settings.local.json

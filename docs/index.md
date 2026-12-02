@@ -75,8 +75,8 @@ One spec per change to `src/`, in [`specs/`](../specs/), written from
 
 ## Agent tooling
 
-These files live in `.claude/`, which is not part of the repository: they exist only in the
-maintainer's working copy.
+These files live in `.claude/` and are versioned with the rest of the repository, except
+`.claude/progress/` and a personal `.claude/settings.local.json`, which `.gitignore` leaves out.
 
 | Path | What it is |
 |---|---|
@@ -88,5 +88,5 @@ maintainer's working copy.
 | `.claude/hooks/guard_git_writes.py` | Blocks git and GitHub writes from every agent. |
 | `.claude/hooks/restrict_writes.py` | Keeps each agent's file edits inside its stage's directories. |
 | `.claude/hooks/progress_timer.py` | Keeps the clock of the `planner` and the `test-writer`, and reminds them every five minutes to report their progress. |
-| `.claude/progress/` | The progress reports of the `planner` and the `test-writer`, one file per agent, rewritten on each pass. |
+| `.claude/progress/` | The progress reports of the `planner` and the `test-writer`, one file per agent, rewritten on each pass. Not versioned. |
 | `.claude/settings.json` | Permissions, attribution off, and the hooks above. |
